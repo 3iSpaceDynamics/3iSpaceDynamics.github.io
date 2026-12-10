@@ -79,6 +79,39 @@ html {
   background-color: LightCoral;
 }
   
+.research-image {
+  margin: 0;
+  padding: 16px 16px 0;
+}
+
+.research-image img {
+  display: block;
+  height: auto;
+  margin: 0 auto;
+}
+
+.research-links {
+  list-style: none;
+  padding: 0;
+}
+
+.research-links li + li {
+  margin-top: 8px;
+}
+
+.research-links a {
+  display: block;
+}
+
+.research-links span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8em;
+}
+
+.research-video {
+  display: inline-block;
+}
 </style>
 </head>
 <body>
@@ -145,35 +178,50 @@ html {
   </div>
 </div> 
  </p>
-        <p>
- <div class="row">
+<div class="row">
   <div class="card">
-    <p>
-    <div class="column">
-      <img src="./assets/projects/flatfab/NIAC_cover_GuzzettiMailen - withLogo - v2.png" style="width:100%">
+    <figure class="research-image">
+      <img src="./assets/projects/programmable-particles/thermochromic-orbit-cycle.png" width="354" height="400" alt="Project illustration of a thermochromic particle in orbit, showing sunlight on one half of Earth and eclipse on the other.">
+    </figure>
+    <div class="container">
+      <h2>Advanced Space Systems with Smart Materials</h2>
+      <p>Our NASA-funded research explores whether clouds of programmable metamaterial particles can help remove small orbital debris. The team studies how temperature-sensitive materials change their optical properties in sunlight and eclipse, and how those changes affect particle motion in orbit. It also models how deployed particle clouds interact with debris.</p>
+      <ul class="research-links">
+        <li><a class="btn" href="https://doi.org/10.2514/1.A36612">Thermochromic Programmable Metamaterial Particle Ensembles<span>Journal of Spacecraft and Rockets · 2026</span></a></li>
+        <li><a class="btn" href="https://doi.org/10.2514/6.2026-0439">Passive Attitude Control of Dust Particles for Active Debris Removal<span>AIAA SciTech · 2026</span></a></li>
+        <li><a class="btn" href="https://www.researchgate.net/publication/396231018_Operational_Envelope_Analysis_and_Conops_Comparisons_for_Small_Debris_Remediation_Using_Programmable_Dust">Operational Envelope Analysis and CONOPS Comparisons for Small Debris Remediation Using Programmable Dust<span>International Astronautical Congress · 2025</span></a></li>
+        <li><a class="btn" href="https://www.researchgate.net/publication/394470829_Programmable_Dust_for_Active_Debris_Remediation_Comparative_Analysis_for_Deployed_Dust_Fields_Preprint_AAS_25-511">Programmable Dust for Active Debris Remediation: Comparative Analysis for Deployed Dust Fields<span>AAS/AIAA Astrodynamics Specialist Conference · 2025</span></a></li>
+      </ul>
     </div>
-    <div class="column">
-      <img src="./assets/projects/flatfab/solar_constant_experiment_square.png" style="width:100%">
-    </div>
-    </p>
-     <div class="container">
-       
-        <h2>Advanced Space Systems with Smart Materials</h2>
-        <p>This research explores unique mission and space system concepts enabled by selected smart materials. It also includes testing these materials under relevant space environment conditions. Current applications feature novel solutions for space structure deployment, re-entry systems, and orbital debris remediation.</p>
-       
-       <p>
-<a href="./assets/projects/flatfab/poster2023.pdf" download> <button class="btn"><i class="fa fa-television"></i> 2023 </button> </a>
-<a href="./assets/projects/flatfab/singla2021.pdf"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2021 </button> </a>
-<a href="https://doi.org/10.1016/j.apmt.2023.101949"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
-<a href="https://doi.org/10.1117/1.JATIS.10.2.024002"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2024 </button> </a>
-  </p>
-       <p>
-       <a href="https://youtu.be/SA0EGtNQh-s"> <button class="btn"><i class="fa fa-youtube-play"></i> NIAC concept </button> </a> </p>
-           </div>
   </div>
 </div>
-  </p>
-      <p>  
+
+<div class="row">
+  <div class="card">
+    <p>
+      <img src="./assets/projects/vr/VR_scene.png" style="width:100%">
+    </p>
+     <div class="container">
+        <h2>Spatial Computing for Trajectory Design and Mission Analysis</h2>
+       <p>This research advances the design of spatial computing frameworks for astrodynamics applications using virtual reality and other immersive environments. Specific spatial reasoning and spatial cognition questions related to astrodynamics tasks are also relevant to this research area.</p>
+       <p>
+          <a href="https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fthe-aerospace-corporation%2FCislunarSystemVRSimulator&data=05%7C02%7Cdzg0029%40auburn.edu%7C9e897745b4cf4ffc5daf08de05c391a8%7Cccb6deedbd294b388979d72780f62d3b%7C0%7C0%7C638954534672295332%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UWVnQbKvXOClOP5oT4%2B3yyB8gvvMPSMFYNeMx7BurfA%3D&reserved=0"> <button class="btn"><i class="fa fa-gamepad"></i> VR Cislunar Constellation Design Toolkit </button> </a>
+     </p>
+     <p>
+         <a href="https://ui.adsabs.harvard.edu/link_gateway/2021AcAau.184..208S/doi:10.1016/j.actaastro.2021.04.004"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2021 </button> </a>
+         <a href="./assets/projects/vr/somavarapu2021.pdf"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2021 </button> </a>
+         <a href="https://www.researchgate.net/profile/Davide-Guzzetti/publication/377411943_CISLUNAR_CR3BP_PERIODIC_ORBIT_IDENTIFICATION_IN_VIRTUAL_REALITY/links/65a59fdf0263d85efce2e52c/CISLUNAR-CR3BP-PERIODIC-ORBIT-IDENTIFICATION-IN-VIRTUAL-REALITY.pdf?origin=publicationSearch&_rtd=e30%3D&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoic2VhcmNoIiwicG9zaXRpb24iOiJwYWdlSGVhZGVyIn19"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
+         <a href="https://ieeexplore.ieee.org/document/10108623"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
+        <a href="https://arc.aiaa.org/doi/abs/10.2514/6.2024-1670"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2024 </button> </a>
+       </p>
+      <ul class="research-links">
+        <li><a class="btn" href="https://www.space-flight.org/docs/2026_summer/Program.pdf#page=16">Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing<span>Eirik Mulder and Davide Guzzetti · 2026 conference program</span></a></li>
+        <li><a class="btn" href="https://www.researchgate.net/publication/394432761_A_Spatial_Computing_Framework_To_Design_Cislunar_CR3BP_Spacecraft_Constellations">A Spatial Computing Framework to Design Cislunar CR3BP Spacecraft Constellations<span>Eirik Mulder, Dhathri Harsha Somavarapu, and Davide Guzzetti · AAS/AIAA Astrodynamics Specialist Conference · 2025</span></a></li>
+      </ul>
+      </div>
+  </div>
+</div>
+
 <div class="row">
   <div class="card">
     <p>
@@ -192,36 +240,12 @@ html {
          <a href="https://doi.org/10.1007/s40295-023-00411-w"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
          <a href="https://doi.org/10.1016/j.actaastro.2024.02.019"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2024 </button> </a>
        </p>
+      <p><a class="btn research-video" href="https://youtu.be/nhd__31VhKg"><i class="fa fa-youtube-play" aria-hidden="true"></i> Watch the SAT Tycoon board game</a></p>
       </div>
   </div>
 </div>
-  </p>
-  
-  <p>  
-<div class="row">
-  <div class="card">
-    <p>
-      <img src="./assets/projects/vr/VR_scene.png" style="width:100%">
-    </p>
-     <div class="container">
-        <h2>Spatial Computing for Trajectory Design and Mission Analysis</h2>
-       <p>This research advances the design of spatial computing frameworks for astrodynamics applications using virtual reality and other immersive environments. Specific spatial reasoning and spatial cognition questions related to astrodynamics tasks are also relevant to this research area.</p>
-       <p>
-          <a href="https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fthe-aerospace-corporation%2FCislunarSystemVRSimulator&data=05%7C02%7Cdzg0029%40auburn.edu%7C9e897745b4cf4ffc5daf08de05c391a8%7Cccb6deedbd294b388979d72780f62d3b%7C0%7C0%7C638954534672295332%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UWVnQbKvXOClOP5oT4%2B3yyB8gvvMPSMFYNeMx7BurfA%3D&reserved=0"> <button class="btn"><i class="fa fa-gamepad"></i> VR Cislunar Constellation Design Toolkit </button> </a>
-     </p>
-     <p>     
-         <a href="https://ui.adsabs.harvard.edu/link_gateway/2021AcAau.184..208S/doi:10.1016/j.actaastro.2021.04.004"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2021 </button> </a>
-         <a href="./assets/projects/vr/somavarapu2021.pdf"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2021 </button> </a> 
-         <a href="https://www.researchgate.net/profile/Davide-Guzzetti/publication/377411943_CISLUNAR_CR3BP_PERIODIC_ORBIT_IDENTIFICATION_IN_VIRTUAL_REALITY/links/65a59fdf0263d85efce2e52c/CISLUNAR-CR3BP-PERIODIC-ORBIT-IDENTIFICATION-IN-VIRTUAL-REALITY.pdf?origin=publicationSearch&_rtd=e30%3D&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoic2VhcmNoIiwicG9zaXRpb24iOiJwYWdlSGVhZGVyIn19"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
-         <a href="https://ieeexplore.ieee.org/document/10108623"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
-        <a href="https://arc.aiaa.org/doi/abs/10.2514/6.2024-1670"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2024 </button> </a> 
-       </p>
-      </div>
-  </div>
-</div>
-  </p>
-  
-  <p>  
+
+  <p>
 <div class="row">
   <div class="card">
     <p>
@@ -233,7 +257,7 @@ html {
     </div>
     </p>
      <div class="container">
-        <h2>Autonomy for Space Flight</h2>
+<h2>Autonomy for Space Flight</h2>
        <p> This research explores the application of modern machine learning to astrodynamics problems, including application to path planning, anomaly detection, and optical navigation.</p>
        <p>
    <a href="https://ieeexplore.ieee.org/abstract/document/8651466"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2019 </button> </a>      
