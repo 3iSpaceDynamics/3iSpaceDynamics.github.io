@@ -98,6 +98,11 @@ html {
 .research-video {
   display: inline-block;
 }
+.spatial-paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
 </style>
 </head>
 <body>
@@ -193,12 +198,12 @@ html {
        <p>
           <a href="https://nam11.safelinks.protection.outlook.com/?url=https%3A%2F%2Fgithub.com%2Fthe-aerospace-corporation%2FCislunarSystemVRSimulator&data=05%7C02%7Cdzg0029%40auburn.edu%7C9e897745b4cf4ffc5daf08de05c391a8%7Cccb6deedbd294b388979d72780f62d3b%7C0%7C0%7C638954534672295332%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=UWVnQbKvXOClOP5oT4%2B3yyB8gvvMPSMFYNeMx7BurfA%3D&reserved=0"> <button class="btn"><i class="fa fa-gamepad"></i> VR Cislunar Constellation Design Toolkit </button> </a>
      </p>
-     <p>
-         <a href="https://www.researchgate.net/profile/Davide-Guzzetti/publication/377411943_CISLUNAR_CR3BP_PERIODIC_ORBIT_IDENTIFICATION_IN_VIRTUAL_REALITY/links/65a59fdf0263d85efce2e52c/CISLUNAR-CR3BP-PERIODIC-ORBIT-IDENTIFICATION-IN-VIRTUAL-REALITY.pdf?origin=publicationSearch&_rtd=e30%3D&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoic2VhcmNoIiwicG9zaXRpb24iOiJwYWdlSGVhZGVyIn19"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
-         <a href="https://ieeexplore.ieee.org/document/10108623"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
-        <a href="https://arc.aiaa.org/doi/abs/10.2514/6.2024-1670"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2024 </button> </a>
-        <a class="btn research-paper" href="https://www.researchgate.net/publication/394432761_A_Spatial_Computing_Framework_To_Design_Cislunar_CR3BP_Spacecraft_Constellations" title="A Spatial Computing Framework to Design Cislunar CR3BP Spacecraft Constellations" aria-label="2025 A Spatial Computing Framework to Design Cislunar CR3BP Spacecraft Constellations"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2025</a>
-        <a class="btn research-paper" href="https://s3.amazonaws.com/amz.xcdsystem.com/A464D031-C624-C138-7D0E208E29BC4EDD_abstract_File26881/FinalPaperUpload_952_0925050134.pdf" title="Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing" aria-label="2026 Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
+     <p class="spatial-paper-links">
+        <a class="btn" href="https://ieeexplore.ieee.org/document/10108623" title="The Case Study of a Computational Model for Immersive Human-Process Interactions within Design Optimization" aria-label="2023 The Case Study of a Computational Model for Immersive Human-Process Interactions within Design Optimization"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2023</a>
+        <a class="btn" href="https://www.researchgate.net/profile/Davide-Guzzetti/publication/377411943_CISLUNAR_CR3BP_PERIODIC_ORBIT_IDENTIFICATION_IN_VIRTUAL_REALITY/links/65a59fdf0263d85efce2e52c/CISLUNAR-CR3BP-PERIODIC-ORBIT-IDENTIFICATION-IN-VIRTUAL-REALITY.pdf?origin=publicationSearch&amp;_rtd=e30%3D&amp;_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoic2VhcmNoIiwicG9zaXRpb24iOiJwYWdlSGVhZGVyIn19" title="Cislunar CR3BP Periodic Orbit Identification in Virtual Reality" aria-label="2023 Cislunar CR3BP Periodic Orbit Identification in Virtual Reality"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2023</a>
+        <a class="btn" href="https://arc.aiaa.org/doi/abs/10.2514/6.2024-1670" title="Analyzing Data-Driven CR3BP Orbit Representations for Immersive Astrodynamics Catalogs" aria-label="2024 Analyzing Data-Driven CR3BP Orbit Representations for Immersive Astrodynamics Catalogs"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2024</a>
+        <a class="btn" href="https://www.researchgate.net/publication/394432761_A_Spatial_Computing_Framework_To_Design_Cislunar_CR3BP_Spacecraft_Constellations" title="A Spatial Computing Framework to Design Cislunar CR3BP Spacecraft Constellations" aria-label="2025 A Spatial Computing Framework to Design Cislunar CR3BP Spacecraft Constellations"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2025</a>
+        <a class="btn" href="https://s3.amazonaws.com/amz.xcdsystem.com/A464D031-C624-C138-7D0E208E29BC4EDD_abstract_File26881/FinalPaperUpload_952_0925050134.pdf" title="Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing" aria-label="2026 Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
       </p>
       </div>
   </div>
