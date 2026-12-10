@@ -136,48 +136,25 @@ html {
 </div> 
 
 <div class="row">
-   <div class="column">
-      <div class="card">
-        <img src="./assets/img/lauren.jpg" style="width:100%">
-        <div class="container">
-          <h2>Lauren Gordon</h2>
-          <p class="title">Undergraduate Student</p>
-          <p> Her research interests include orbit design and trajectory analysis, particularly in the context of crewed lunar exploration and mission safety. </p>
-        </div>
-      </div>
-  </div> 
-<div class="column">
-      <div class="card">
-        <img src="./assets/img/ozo.jpg" style="width:100%">
-        <div class="container">
-          <h2>Ozo Kasahara</h2>
-          <p class="title">Undergraduate Student</p>
-          <p>My research interests are space systems engineering, immersive analytics, and mission design.</p>
-        </div>
-      </div>
-  </div> 
- 
-</div> 
-
-<div class="row">
-   
-     <div class="column">
-      <div class="card">
-        <img src="./assets/img/eirik.jpg" style="width:100%">
-        <div class="container">
-          <h2>Eirik Mulder</h2>
-          <p class="title">Undergraduate Student</p>
-          <p> His research interests include user interaction design, immersive reality, astrodynamics, and machine learning. </p>
-        </div>
-      </div>
-  </div> 
   <div class="column">
-      <div class="card">
-        <img src="./assets/img/placeholder.png" style="width:100%; visibility:hidden">
-        <div class="container">
-          
-        </div>
+    <div class="card">
+      <img src="./assets/img/lauren.jpg" style="width:100%">
+      <div class="container">
+        <h2>Lauren Gordon</h2>
+        <p class="title">Undergraduate Student</p>
+        <p> Her research interests include orbit design and trajectory analysis, particularly in the context of crewed lunar exploration and mission safety. </p>
       </div>
+    </div>
+  </div>
+  <div class="column">
+    <div class="card">
+      <img src="./assets/img/eirik.jpg" style="width:100%">
+      <div class="container">
+        <h2>Eirik Mulder</h2>
+        <p class="title">Undergraduate Student</p>
+        <p> His research interests include user interaction design, immersive reality, astrodynamics, and machine learning. </p>
+      </div>
+    </div>
   </div>
 </div>
 
