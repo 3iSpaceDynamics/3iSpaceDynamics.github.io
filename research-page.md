@@ -173,10 +173,10 @@ html {
       <h2>Advanced Space Systems with Smart Materials</h2>
       <p>This research explores unique mission and space system concepts enabled by selected smart materials. It also includes testing these materials under relevant space environment conditions. Current applications feature novel solutions for space structure deployment, re-entry systems, and orbital debris remediation.</p>
       <p>
-        <a class="btn research-paper" href="https://doi.org/10.2514/1.A36612" title="Thermochromic Programmable Metamaterial Particle Ensembles" aria-label="2026 Thermochromic Programmable Metamaterial Particle Ensembles"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
-        <a class="btn research-paper" href="https://doi.org/10.2514/6.2026-0439" title="Passive Attitude Control of Dust Particles for Active Debris Removal" aria-label="2026 Passive Attitude Control of Dust Particles for Active Debris Removal"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
         <a class="btn research-paper" href="https://www.researchgate.net/publication/396231018_Operational_Envelope_Analysis_and_Conops_Comparisons_for_Small_Debris_Remediation_Using_Programmable_Dust" title="Operational Envelope Analysis and CONOPS Comparisons for Small Debris Remediation Using Programmable Dust" aria-label="2025 Operational Envelope Analysis and CONOPS Comparisons for Small Debris Remediation Using Programmable Dust"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2025</a>
         <a class="btn research-paper" href="https://www.researchgate.net/publication/394470829_Programmable_Dust_for_Active_Debris_Remediation_Comparative_Analysis_for_Deployed_Dust_Fields_Preprint_AAS_25-511" title="Programmable Dust for Active Debris Remediation: Comparative Analysis for Deployed Dust Fields" aria-label="2025 Programmable Dust for Active Debris Remediation: Comparative Analysis for Deployed Dust Fields"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2025</a>
+        <a class="btn research-paper" href="https://doi.org/10.2514/1.A36612" title="Thermochromic Programmable Metamaterial Particle Ensembles" aria-label="2026 Thermochromic Programmable Metamaterial Particle Ensembles"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
+        <a class="btn research-paper" href="https://doi.org/10.2514/6.2026-0439" title="Passive Attitude Control of Dust Particles for Active Debris Removal" aria-label="2026 Passive Attitude Control of Dust Particles for Active Debris Removal"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
       </p>
     </div>
   </div>
@@ -197,8 +197,8 @@ html {
          <a href="https://www.researchgate.net/profile/Davide-Guzzetti/publication/377411943_CISLUNAR_CR3BP_PERIODIC_ORBIT_IDENTIFICATION_IN_VIRTUAL_REALITY/links/65a59fdf0263d85efce2e52c/CISLUNAR-CR3BP-PERIODIC-ORBIT-IDENTIFICATION-IN-VIRTUAL-REALITY.pdf?origin=publicationSearch&_rtd=e30%3D&_tp=eyJjb250ZXh0Ijp7ImZpcnN0UGFnZSI6ImhvbWUiLCJwYWdlIjoic2VhcmNoIiwicG9zaXRpb24iOiJwYWdlSGVhZGVyIn19"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
          <a href="https://ieeexplore.ieee.org/document/10108623"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
         <a href="https://arc.aiaa.org/doi/abs/10.2514/6.2024-1670"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2024 </button> </a>
-        <a class="btn research-paper" href="https://s3.amazonaws.com/amz.xcdsystem.com/A464D031-C624-C138-7D0E208E29BC4EDD_abstract_File26881/FinalPaperUpload_952_0925050134.pdf" title="Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing" aria-label="2026 Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
         <a class="btn research-paper" href="https://www.researchgate.net/publication/394432761_A_Spatial_Computing_Framework_To_Design_Cislunar_CR3BP_Spacecraft_Constellations" title="A Spatial Computing Framework to Design Cislunar CR3BP Spacecraft Constellations" aria-label="2025 A Spatial Computing Framework to Design Cislunar CR3BP Spacecraft Constellations"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2025</a>
+        <a class="btn research-paper" href="https://s3.amazonaws.com/amz.xcdsystem.com/A464D031-C624-C138-7D0E208E29BC4EDD_abstract_File26881/FinalPaperUpload_952_0925050134.pdf" title="Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing" aria-label="2026 Structuring Large-Scale Optimization of Cislunar Constellations via Spatial Computing"><i class="fa fa-file-pdf-o" aria-hidden="true"></i> 2026</a>
       </p>
       </div>
   </div>
@@ -222,7 +222,7 @@ html {
          <a href="https://doi.org/10.1007/s40295-023-00411-w"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2023 </button> </a>
          <a href="https://doi.org/10.1016/j.actaastro.2024.02.019"> <button class="btn"><i class="fa fa-file-pdf-o"></i> 2024 </button> </a>
        </p>
-      <p><a class="btn research-video" href="https://youtu.be/nhd__31VhKg"><i class="fa fa-youtube-play" aria-hidden="true"></i> Watch the SAT Tycoon board game</a></p>
+      <p><a class="btn research-video" href="https://youtu.be/nhd__31VhKg"><i class="fa fa-youtube-play" aria-hidden="true"></i> Watch the Satellite Tycoon board game</a></p>
       </div>
   </div>
 </div>
