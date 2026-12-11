@@ -172,7 +172,7 @@ html {
 <div class="row">
   <div class="card">
     <figure class="research-image">
-      <img src="./assets/projects/programmable-particles/thermochromic-orbit-cycle.png" width="354" height="400" alt="Project illustration of a thermochromic particle in orbit, showing sunlight on one half of Earth and eclipse on the other.">
+      <img src="./assets/projects/programmable-particles/thermochromic-orbit-cycle.gif" width="354" height="354" alt="Animation of a thermochromic particle orbiting Earth through sunlight and eclipse.">
     </figure>
     <div class="container">
       <h2>Advanced Space Systems with Smart Materials</h2>
